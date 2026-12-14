@@ -1,0 +1,5 @@
+{
+  "name": "herdr-session-restore",
+  "version": "1.0.0",
+  "description": "Bind Antigravity CLI (agy) and Pi sessions to Herdr terminals and restore them after reboot."
+}
